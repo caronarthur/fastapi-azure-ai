@@ -1,12 +1,16 @@
 __pycache__/
 *.pyc
-.env
-.venv/
-.env.*
-.DS_Store
 
-# Docker
-*.log
+# Local secrets / env files
+.env
+.env.*
+!.env.example
+
+# Virtual env
+.venv/
+
+# OS
+.DS_Store
 
 # IDE
 .vscode/
